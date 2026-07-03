@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  --teal-darkest: #0F3D3E;
+  --teal-dark: #1A6B6C;
+  --teal-mid: #2A9D9E;
+  --teal-light: #E8F4F4;
+  --teal-lightest: #F0F9F9;
+}
+
+* {
+  font-family: 'Inter', sans-serif;
+}
